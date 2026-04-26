@@ -1,0 +1,11 @@
+SQL_KEYWORDS = {
+    'SELECT', 'FROM', 'WHERE', 'INSERT', 'UPDATE', 'DELETE', 'CREATE',
+    'TABLE', 'VALUES', 'AND', 'OR', 'NOT', 'LIKE', 'IN', 'BETWEEN',
+    'JOIN', 'INNER', 'LEFT', 'RIGHT', 'ON', 'AS', 'ORDER', 'BY',
+    'GROUP', 'HAVING', 'LIMIT', 'OFFSET', 'ASC', 'DESC', 'NULL', 'TRUE',
+    'FALSE'
+}
+TOKEN_TYPES = [
+    "KEYWORD", "IDENTIFIER", "NUMBER", "STRING",
+    "OPERATOR", "SPECIAL", "UNKNOWN"
+]
